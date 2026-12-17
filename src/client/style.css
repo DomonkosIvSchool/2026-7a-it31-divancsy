@@ -2,6 +2,17 @@
 
 /* Eigene Farben: ändere sie hier einmal, dann gelten sie überall (Tailwind: bg-brand, text-brand ...) */
 @theme {
-  --color-brand: #7c3aed;
-  --color-brand-dark: #5b21b6;
+  /* Basslab-Marke-Farben: deep violet with a warm stage-Light */
+  --color-brand: #6d28d9;
+  --color-brand-dark: #4c1d95;
+  --color-brand-soft: #ede9fe;
+  --color-brand-line: #ddd6fe;
+}
+
+/* Basslab-Feint: slightly condensed, good for lists */
+@layer base {
+  body {
+    font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+    background: linear-gradient(180deg, #f8fafc 0%, #f4f0ff 100%);
+  }
 }
